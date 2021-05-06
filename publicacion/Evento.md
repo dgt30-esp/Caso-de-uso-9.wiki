@@ -49,7 +49,7 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 
 - La posición geográfica debe estar contenida en el territorio español
 
-- Se establece una frecuencia de envío de mensajes máxima de un mensaje cada 10 segundos para eventos de tipo VAC en camino y de 100 segundos para tipo VAC en intervención
+- Se establece una frecuencia de envío de mensajes máxima de un mensaje cada 10 segundos para eventos de tipo **VAC en camino** y de 100 segundos para tipo **VAC en intervención**
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
