@@ -33,12 +33,16 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   [
       {
           "id": 1,
-          "name": "Start"
+          "name": "VAC en camino"
       },
       {
           "id": 2,
-          "name": "End"
-      } 
+          "name": "VAC en intervención"
+      },
+      {
+          "id": 3,
+          "name": "VAC intervención finalizada"
+      }
   ]
   ```
 
