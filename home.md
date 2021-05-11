@@ -20,7 +20,3 @@ Para **publicar** información se dispone una API REST:
 - Información relativa al evento que se debe enviar:
 
 > [Evento](publicacion/Evento)
-
-## Suscripción
-
-Estamos trabajando en esta sección actualmente. Muy pronto estará disponible.
