@@ -24,7 +24,7 @@ Esta página está dedicada a preguntas frecuentes sobre la publicación de even
 
 **Q:** *El actionID es un identificador único del evento. ¿Debe ser el mismo durante el envío de todas las actualizaciones de estado de un mismo evento o debe cambiar cada vez que se envía un mensaje con el estado?*
 
-**A:** El actionID debe ser único para cada evento. Entendemos como evento el conjunto de comunicaciones que se envían a la plataforma desde el momento que el VAC acepta la intervención y hasta que la finaliza. 
+**A:** El actionID debe ser único para cada evento. Entendemos como evento el conjunto de comunicaciones que se envían desde que el VAC acepta la asistencia al vehículo accidentado y que incluye los tres estados (camino, intervención y fin intervención)
 
 ---
 
