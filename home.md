@@ -3,7 +3,7 @@ El **caso de uso 9** está dedicado a la información relativa a la ubicación d
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
-> https://use-case-9-dev.cmobility30.es:8443
+> https://use-case-9-in-dev.cmobility30.es:8443
 
 ## Publicación
 
