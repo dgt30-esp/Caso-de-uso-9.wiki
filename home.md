@@ -32,3 +32,7 @@ Para **publicar** información se dispone una API REST:
 Los datos recibidos como tipo de evento "Intervención" por este caso de uso serán publicados como eventos estáticos a través de la bandeja de salida. 
 
 La información relativa a esta interface de consumo se puede encontrar [aquí](https://gitlab.cmobility30.es/dgt3.0_esp/caso-de-uso-4)
+
+#### Información Disponible:
+
+La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.
