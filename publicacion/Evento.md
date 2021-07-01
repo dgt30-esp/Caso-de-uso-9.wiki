@@ -61,7 +61,7 @@ Este endpoint permite el envío de múltiples eventos al mismo tiempo. Todos ell
 
 #### Descripción de los campos del evento
 
-** * = Campo requerido **
+*** = Campo requerido**
 
 - actionId * (texto): Identificador único del evento
 
