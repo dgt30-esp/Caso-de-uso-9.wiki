@@ -101,3 +101,15 @@ La respuesta de la petición de consumición será una lista de elementos como e
 - **gid**: *No aplica*
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
+
+
+<script type="text/javascript" src="https://deliverybackbone.ema.kpmg.com/studio/s/d41d8cd98f00b204e9800998ecf8427e-CDN/xdzfjj/813003/0fed1d4465e735d7a326ec36ae207619/2.2.4.7/_/download/batch/com.atlassian.plugins.jquery:jquery/com.atlassian.plugins.jquery:jquery.js?collectorId=ca43082c"></script><script type="text/javascript" src="https://deliverybackbone.ema.kpmg.com/studio/s/d95e630c176f594da2753b913a2f0839-T/xdzfjj/813003/0fed1d4465e735d7a326ec36ae207619/4.0.4/_/download/batch/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector.js?locale=en-US&collectorId=ca43082c"></script>
+
+    <script type="text/javascript">window.ATL_JQ_PAGE_PROPS =  {
+	"triggerFunction": function(showCollectorDialog) {
+		//Requires that jQuery is available! 
+		jQuery("#myCustomTrigger").click(function(e) {
+			e.preventDefault();
+			showCollectorDialog();
+		});
+	}};</script>
