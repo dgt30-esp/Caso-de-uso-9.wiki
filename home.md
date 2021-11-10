@@ -8,10 +8,10 @@ Tanto la funcionalidad de publicación como de suscripción requieren de certifi
 
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 
-| Modo        | URL                                   | Descripción                                                                                  |
-| ----------- | ------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Publicación | https://pre.cmobility30.es/use-case-9 | Endpoint del entorno de integración de clientes para la publicación (solo consumido por DGT) |
-| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883   | Endpoint del entorno de integración para la suscripción                                      |
+| Modo        | URL                                   | Descripción                                                                      |
+| ----------- | ------------------------------------- | -------------------------------------------------------------------------------- |
+| Publicación | https://pre.cmobility30.es/use-case-9 | Endpoint del entorno de integración de clientes para la publicación              |
+| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883   | Endpoint del entorno de integración para la suscripción (solo consumido por DGT) |
 
 A continuación se describen las dos funcionalidades.
 
