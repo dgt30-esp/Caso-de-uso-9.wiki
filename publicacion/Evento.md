@@ -22,43 +22,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   }
   ```
 
-#### Envío de múltiples eventos
-
-Este endpoint permite el envío de múltiples eventos al mismo tiempo. Todos ellos deben cumplir con los mismos requisitos que si fueran enviados individualmente.
-
-- Method: POST
-
-- URL: {baseUrl}/v1/**events**
-
-- Body (array de elementos en formato JSON):
-  
-  ```json
-  [
-      {
-          "actionId": "CLI_235",
-          "beaconId": "00:1B:44:11:3A:B7",
-          "beaconTypeId": 1,
-          "timestamp": "{{$isoTimestamp}}",
-          "lon": -0.979758,
-          "lat": 41.694851,
-          "eventTypeId": 1,
-          "hdop": 1,
-          "speed": 120
-      },
-      {
-          "actionId": "CLI_235",
-          "beaconId": "00:1B:44:11:3A:B8",
-          "beaconTypeId": 1,
-          "timestamp": "{{$isoTimestamp}}",
-          "lon": -0.978548,
-          "lat": 41.684751,
-          "eventTypeId": 1,
-          "hdop": 1,
-          "speed": 120
-      }
-  ]
-  ```
-
 #### Descripción de los campos del evento
 
 *** = Campo requerido**
