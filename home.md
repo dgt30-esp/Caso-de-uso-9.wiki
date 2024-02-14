@@ -21,7 +21,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
@@ -39,7 +39,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 Los datos recibidos como tipo de evento **"Intervención"** por este caso de uso serán publicados como eventos estáticos a través de la bandeja de salida. 
 
-La información relativa a esta interface de consumo se puede encontrar [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/caso-de-uso-4)
+~~La información relativa a esta interface de consumo se puede encontrar [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/caso-de-uso-4)~~
 
 La respuesta de la petición de consumición será una lista de elementos como el siguiente:
 
