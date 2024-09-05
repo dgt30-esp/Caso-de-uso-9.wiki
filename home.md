@@ -11,7 +11,6 @@ A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo        | URL                                   | Descripción                                                                      |
 | ----------- | ------------------------------------- | -------------------------------------------------------------------------------- |
 | Publicación | https://pre.cmobility30.es/use-case-9 | Endpoint del entorno de integración de clientes para la publicación              |
-| Suscripción | mqtt://mqtt.pre.cmobility30.es:8883   | Endpoint del entorno de integración para la suscripción (solo consumido por DGT) |
 
 A continuación se describen las dos funcionalidades.
 
@@ -34,72 +33,6 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 - Preguntas frecuentes:
 
 > [FAQ](publicacion/FAQ)
-
-## Consumición
-
-Los datos recibidos como tipo de evento **"Intervención"** por este caso de uso serán publicados como eventos estáticos a través de la bandeja de salida. 
-
-~~La información relativa a esta interface de consumo se puede encontrar [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/caso-de-uso-4)~~
-
-La respuesta de la petición de consumición será una lista de elementos como el siguiente:
-
-```json
-{
-            "pmvGeomWkt": null,
-            "pmvId": 511,
-            "pmvMsg": "VAC en intervención",
-            "pmvImg": "P50",
-            "pmvType": 1,
-            "pmvProv": null,
-            "pmvRoad": null,
-            "pmvPk": 0.0,
-            "pmvPkIni": 0.0,
-            "pmvPkFin": 0.0,
-            "pmvDirection": 1,
-            "pmvCategory": null,
-            "pmvMode": null,
-            "pmvProvFin": 0,
-            "pmvRoadFin": null,
-            "pmvEvent": 0,
-            "gid": null
-}
-```
-
-- **pmvGeomWkt**: *No aplica*
-
-- **pmvId**: Número de identificación del PMV
-
-- **pmvMsg**: Mensaje del estado del VAC
-
-- **pmvImg**: *No aplica*
-
-- **pmvType**: Tipo de PMV
-
-- **pmvProv**: Provincia del evento
-
-- **pmvRoad**: Carretera del evento
-
-- **pmvPk**: Punto kilométrico del evento
-
-- **pmvPkIni**: *No aplica*
-
-- **pmvPkFin**: *No aplica*
-
-- **pmvDirection**: Dirección de la carretera del evento
-
-- **pmvCategory**: Categoría del PMV
-
-- **pmvMode**: Modo del PMV
-
-- **pmvProvFin**: *No aplica*
-
-- **pmwRoadFin**: *No aplica*
-
-- **pmvEvent**: *No aplica*
-
-- **gid**: *No aplica*
-
-**Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
 
 ## Errores
 
