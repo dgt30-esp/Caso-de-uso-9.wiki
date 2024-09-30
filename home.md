@@ -32,7 +32,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Preguntas frecuentes:
 
-> [FAQ](publicacion/FAQ)
+> [FAQ](https://github.com/dgt30-esp/Caso-de-uso-9/wiki/FAQ)
 
 ## Errores
 
