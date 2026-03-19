@@ -8,7 +8,7 @@ Esta página está dedicada a preguntas frecuentes sobre la publicación de even
 
 **A:** La operativa que se espera es la siguiente:
 
-- El VAC inicia el proceso y comienza el envío del tipo “VAC en camino” (id 1) periódicamente cada 10 segundos como máximo hasta llegar al lugar de la asistencia
+- El VAC inicia el proceso y se envía un único mensaje del tipo “VAC en camino” (id 1)
 
 - Una vez comienza la asistencia, se envía el tipo “VAC en intervención” (id 2) periódicamente cada 100 segundos como máximo
 
