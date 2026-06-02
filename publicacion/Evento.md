@@ -51,10 +51,9 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 - La posición geográfica debe estar contenida en el territorio español
 
 - Se establece a continuación el orden, cantidad y frecuencia de los mensajes:
-  1. Eventos de tipo **VAC en camino**, un único mensaje.
-  2. Eventos de tipo **VAC en intervención**, tantos mensajes como dure la intervención con una 
+  1. Eventos de tipo **VAC en intervención**, tantos mensajes como dure la intervención con una 
      frecuencia de 100 segundos entre ellos.
-  3. Eventos de tipo **VAC intervención finalizada**, un único mensaje.
+  2. Eventos de tipo **VAC intervención finalizada**, un único mensaje.
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
